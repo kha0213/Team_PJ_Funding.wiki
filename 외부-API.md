@@ -7,4 +7,5 @@
 ### 네이버 회원가입 API
 [naver wep 개발가이드](https://developers.naver.com/docs/login/web/)<br>
 ### 네이버 톡톡
-[네이버 톡톡](https://docs.ncloud.com/ko/chatbot/chatbot-2-2.html)<br>
+[네이버 톡톡 docs](https://docs.ncloud.com/ko/chatbot/chatbot-2-2.html)<br>
+[톡톡 파트너센터](https://partner.talk.naver.com/accounts)<br>
